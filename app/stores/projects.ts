@@ -306,18 +306,18 @@ export const useProjectsStore = defineStore('projects', {
           fr: 'Site freelancing',
         },
         description: {
-          en: 'My freelance web developer showcase website.\n- Presents my services, skills and achievements\n- Built with Vue.js, with a PostgreSQL database',
-          fr: 'Mon site vitrine de développeur web freelance.\n- Présente mes services, mes compétences et mes réalisations\n- Construit avec Vue.js, avec une base de données PostgreSQL',
+          en: 'My freelance web developer website.\n- A 3D shopping street moves along as you scroll, with one building per section\n- Presents my offers, prices and projects, with a contact form\n- Built with Vue.js and Three.js, and readable without 3D',
+          fr: 'Mon site de développeur web freelance.\n- Une rue commerçante en 3D défile avec la page, avec un bâtiment par section\n- Présente mes offres, mes prix et mes réalisations, avec un formulaire de contact\n- Construit avec Vue.js et Three.js, et lisible sans la 3D',
         },
         file: {
           en: 'freelance.html',
           fr: 'freelance.html',
         },
-        date: '2025',
+        date: '2025-2026',
         starred: false,
         category: 'personal',
         status: 'online',
-        technologies: ['Vite', 'Vue.js', 'HTML', 'CSS', 'Tailwind CSS', 'JavaScript', 'TypeScript', 'Docker', 'Caddy', 'Git'],
+        technologies: ['Vite', 'Vue.js', 'Three.js', 'HTML', 'CSS', 'JavaScript', 'Docker', 'Caddy', 'Git'],
         images: [
           freelance1,
           freelance2,
